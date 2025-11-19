@@ -1,16 +1,19 @@
-## Hi there 👋
+👋 Salom, men Sarvinoz!
+📌 Flutter Developer | 🎓 Axborot Xavfsizligi talabasi
 
-<!--
-**SarvinozDev/SarvinozDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Men hozirda Flutter bo‘yicha loyihalar qilaman va mobil ilovalar yaratishni o‘rganyapman. Kelajakda to‘liq professional Mobile Developer bo‘lishni maqsad qilganman.
 
-Here are some ideas to get you started:
+🛠 Texnologiya va Skills
 
-- 🔭 I’m currently working on git
-- 🌱 I’m currently learning git
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Languages & Frameworks
+
+Dart / Flutter
+HTML / CSS / JavaScript (basic)
+Python (basic)
+
+Tools
+
+Git & GitHub
+Figma
+Firebase (o‘rganish jarayonida)
+VS Code / Android Studio
